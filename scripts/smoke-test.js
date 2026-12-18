@@ -138,6 +138,8 @@ for (const path of NOT_FOUND) {
     test(`${path} returns 404`, async () => {
         const res = await request(path);
         assert(res.status === 404, `expected status 404, got ${res.status}`);
+        assert(visibleText(res.body).includes('Page not found'), 'missing text: "Page not found"');
+        assert(!res.body.includes('Application error'), 'page rendered a Next.js "Application error"');
     });
 }
 
