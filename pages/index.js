@@ -41,7 +41,7 @@ export default function Home({ events }) {
             <a className='inline-block text-sm lg:text-base xl:text-xl' target="_blank" rel="noreferrer" href="https://us14.campaign-archive.com/home/?u=d9dcc8b8380559a2218a1e426&id=9259d2343b">
               BEHIND THE BOOTH
             </a>
-            <div className='text-white'>SILO&apos;S DANCE MUSIC NEWS & CULTURE NEWSLETTER</div>
+            <div className='text-white text-xs sm:text-base'>SILO&apos;S DANCE MUSIC NEWS & CULTURE NEWSLETTER</div>
         </div>
         <Divider className='mt-8' />
         <div className='mx-auto w-10/12 md:w-7/12'></div>
