@@ -23,7 +23,7 @@ export default function Home({ events }) {
           <Divider />
           <div className='text-center pt-8 m-auto sm:w-[620px] lg:w-[800px]'>
             <a target="_blank" rel="noreferrer" href="https://www.forthamilton.com/shop/p/silo-vodka-1l">
-              <div>SILO VODKA: NOW AVAILABLE ONLINE</div>
+              <div className='text-sm lg:text-base xl:text-xl'>SILO VODKA: NOW AVAILABLE ONLINE</div>
               <div className='pt-2 m-auto w-7/12 sm:w-[260px] lg:w-[300px]'>
                 <Image
                   src="/Silo%20Vodka%20with%20festive%20winter%20greenery.webp"
