@@ -1,13 +1,16 @@
 name: Smoke tests
 
-# Runs on every pull request into master, and on every push to master.
-# The push run lets Heroku's "Wait for CI to pass before deploy" option
+# Runs on every pull request into master and on every push to any branch,
+# so a branch pushed to a fork (e.g. alexneu/silo) is tested before its PR is opened.
+# The push run on master lets Heroku's "Wait for CI to pass before deploy" option
 # hold an automatic deploy until these checks are green.
+# It can also be started by hand from the Actions tab ("Run workflow").
 on:
   pull_request:
     branches: [master]
   push:
-    branches: [master]
+    branches: ['**']
+  workflow_dispatch:
 
 permissions:
   contents: read

@@ -23,7 +23,7 @@ export default function Home({ events }) {
           <Divider />
           <div className='text-center pt-8 m-auto sm:w-[620px] lg:w-[800px]'>
             <a target="_blank" rel="noreferrer" href="https://www.forthamilton.com/shop/p/silo-vodka-1l">
-              <div>SILO VODKA: NOW AVAILABLE ONLINE</div>
+              <div className='text-sm lg:text-base xl:text-xl'>SILO VODKA: NOW AVAILABLE ONLINE</div>
               <div className='pt-2 m-auto w-7/12 sm:w-[260px] lg:w-[300px]'>
                 <Image
                   src="/Silo%20Vodka%20with%20festive%20winter%20greenery.webp"
@@ -38,15 +38,15 @@ export default function Home({ events }) {
           </div>
           <Divider className='mt-8' />
           <div className='text-center pt-8 m-auto sm:w-[620px] lg:w-[800px]'>
-            <a target="_blank" rel="noreferrer" href="https://us14.campaign-archive.com/home/?u=d9dcc8b8380559a2218a1e426&id=9259d2343b">
-              <div className='text-sm lg:text-base xl:text-xl'>[ BEHIND THE BOOTH ]</div>
-              <div>SILO&apos;S DANCE MUSIC NEWS & CULTURE NEWSLETTER</div>
+            <a className='inline-block text-sm lg:text-base xl:text-xl' target="_blank" rel="noreferrer" href="https://us14.campaign-archive.com/home/?u=d9dcc8b8380559a2218a1e426&id=9259d2343b">
+              BEHIND THE BOOTH
             </a>
+            <div className='text-white text-xs sm:text-base'>SILO&apos;S DANCE MUSIC NEWS & CULTURE NEWSLETTER</div>
         </div>
         <Divider className='mt-8' />
         <div className='mx-auto w-10/12 md:w-7/12'></div>
           <div className="flex flex-wrap sm:w-10/12 lg:w-7/12 mx-auto">
-              { events.data.filter((event) => event.status !== 'cancelled').map((event) => <EventComponent key={event.id} event={event} />) }
+              { events.data.filter((event) => event.status !== 'cancelled').map((event) => <EventComponent key={event.id} event={event} whiteTitle />) }
           </div>
         </div>  
       </main>
