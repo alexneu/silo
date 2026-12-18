@@ -28,7 +28,7 @@ export async function getServerSideProps(context) {
     }
 }
 
-export const EventComponent = ({ event }) => {
+export const EventComponent = ({ event, whiteTitle = false }) => {
     const {
         name,
         date,
@@ -59,7 +59,7 @@ export const EventComponent = ({ event }) => {
                     {d.toLocaleString("en-US", options)}
                 </div>
                 <div className="cursor-pointer hover:underline uppercase text-[14px] xs:text-base sm:text-lg lg:text-xl py-2">
-                    <Link href={url}>{name}</Link>
+                    <Link href={url}><a className={whiteTitle ? 'text-white' : undefined}>{name}</a></Link>
                 </div>
             </div>
         </div>

@@ -46,7 +46,7 @@ export default function Home({ events }) {
         <Divider className='mt-8' />
         <div className='mx-auto w-10/12 md:w-7/12'></div>
           <div className="flex flex-wrap sm:w-10/12 lg:w-7/12 mx-auto">
-              { events.data.filter((event) => event.status !== 'cancelled').map((event) => <EventComponent key={event.id} event={event} />) }
+              { events.data.filter((event) => event.status !== 'cancelled').map((event) => <EventComponent key={event.id} event={event} whiteTitle />) }
           </div>
         </div>  
       </main>
