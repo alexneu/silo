@@ -93,8 +93,8 @@ const Menu = ({ onNavClick }) => {
               <Link href="/events">
                   <a className='block w-3/4 mt-1' onClick={onNavClick}>EVENTS</a>
               </Link>
-              <Link href="/comedy-and-community">
-                  <a className='block w-3/4 mt-1' onClick={onNavClick}>COMMUNITY</a>
+              <Link href="/open-decks">
+                  <a className='block w-3/4 mt-1' onClick={onNavClick}>OPEN DECKS</a>
               </Link>
               <Link href="/faq">
                   <a className='block w-3/4 mt-1' onClick={onNavClick}>FAQ</a>

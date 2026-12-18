@@ -22,7 +22,8 @@ export default function About() {
                     <p>SILO, formerly known as Secret Loft, started as an underground party in a converted auto garage in Williamsburg in 2012. Over the years, as Secret Loft grew from an earnest experiment into a full-blown series with an energized following, so too did the vision, and SILO began to take shape.</p>
                     <br></br>
                     <p>SILO opened in early 2023.</p>
-                    <p>We are open on Wednesdays 8pm-1am, Thursdays 9pm-3am, Fridays and Saturdays from 10pm-4am, and sometimes Sundays from 4-10pm.</p>
+                    <p>We are usually open on Tuesdays and Wednesdays 7pm-2am for Open Decks, Thursdays, Fridays and Saturdays from 10pm-4am, and sometimes Sundays from 4-10pm.</p>
+                    <p>Our schedule is subject to change, with special events and varying party times, so always be sure to check our Dice ticketing page or the home page of this website for up to date event times.</p>
                     <div className='relative pt-8 pb-2 w-full text-md md:text-lg cursor-pointer hover:underline'>
                         <Link href="/photos">Photos</Link>
                     </div>
