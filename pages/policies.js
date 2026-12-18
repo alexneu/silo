@@ -17,7 +17,7 @@ export default function Policies() {
                 <div style={{display: "none"}}>
                     <div className='mt-8 prompt'><b>PACBI STATEMENT</b></div>
                     <div className='mt-4'>
-                        <p>We endorse the Palestinian Campaign for the Academic and Cultural Boycott of Israel (<span className="newsletter-link"><Link className="newsletter-link" target="_blank" href="https://bdsmovement.net/pacbi/cultural-boycott-guidelines">PACBI</Link></span>) and pledge to boycott all institutions and funders complicit in the Israeli occupation and genocide.</p>
+                        <p>We endorse the Palestinian Campaign for the Academic and Cultural Boycott of Israel (<Link target="_blank" href="https://bdsmovement.net/pacbi/cultural-boycott-guidelines">PACBI</Link>) and pledge to boycott all institutions and funders complicit in the Israeli occupation and genocide.</p>
                         <br/>
                         <p>SILO Brooklyn vows to:</p>
                         <ul>
@@ -29,7 +29,7 @@ export default function Policies() {
                         <br/>
                         <p>PACBI rejects on principle boycotts of individuals based on their identity (such as citizenship, race, gender, sexuality, or religion) or opinion. Mere affiliation of Israeli cultural workers to an Israeli cultural institution is therefore not grounds for boycott. If, however, an individual is representing the state of Israel or a complicit Israeli institution, or is commissioned/recruited to participate in Israel&apos;s efforts to “rebrand” itself, then their activities are subject to this institutional boycott the PACBI movement is calling for.</p>
                         <br/>
-                        <div className="newsletter-link"><Link target="_blank" href="https://www.writersagainstthewarongaza.com/pacbi">Writers Against the War on Gaza: PACBI FAQ</Link></div>
+                        <div><Link target="_blank" href="https://www.writersagainstthewarongaza.com/pacbi">Writers Against the War on Gaza: PACBI FAQ</Link></div>
                     </div>
                 </div>
             </div>
