@@ -13,7 +13,12 @@ const nextConfig = {
       },
       {
         source: '/community',
-        destination: '/comedy-and-community',
+        destination: '/open-decks',
+        permanent: false,
+      },
+      {
+        source: '/comedy-and-community',
+        destination: '/open-decks',
         permanent: false,
       },
     ]

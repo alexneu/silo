@@ -87,7 +87,7 @@ const Links = () => {
         <Link href="/photos">PHOTOS</Link>
       </div>
       <div className='inline-block ml-6'>
-        <Link href="/comedy-and-community">COMMUNITY</Link>
+        <Link href="/open-decks">OPEN DECKS</Link>
       </div>
       <div className='inline-block ml-6'>
         <Link href="/contact">CONTACT</Link>
